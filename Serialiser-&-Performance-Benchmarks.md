@@ -32,7 +32,7 @@ When parsing this JSON string back to an object the whole string is first run th
 
 My initial Serialiser class solved the problem but was around 5x slower than doing a baseline JSON.stringify() and JSON.parse() because of the extra processing required to identify special objects and handle them. While some performance hit will be required to process custom serialisation I wanted to try and speed up this critical process.
 
-I decided to try and reduce the amount of processing the Serialiser had to traversing the object tree by modifying the special object .toJSON methods. This meant that a basic JSON.stringify() would actually convert the object into the desired JSON string with the $date marker automatically.
+I decided to try and reduce the amount of processing the Serialiser had to do traversing the object tree by modifying the special object .toJSON methods. This meant that a basic JSON.stringify() would actually convert the object into the desired JSON string with the $date marker automatically.
 
 You can see the resulting benchmark below:
 
