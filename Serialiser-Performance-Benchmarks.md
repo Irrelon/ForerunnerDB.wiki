@@ -36,11 +36,11 @@ I decided to try and reduce the amount of processing the Serialiser had to trave
 
 You can see the resulting benchmark below:
 
-> Baseline is pure native JSON.stringify() and JSON.parse() without support for object instance encoding.
+> **Baseline** is pure native JSON.stringify() and JSON.parse() without support for object instance encoding.
 
-> Current Implementation is the naive approach which traverses the object trees.
+> **Current Implementation** is the naive approach which traverses the object trees.
 
-> New Implementation is the new approach that modifies the toJSON() method on stringify and uses a reviver method passed to JSON.parse() on parse.
+> **New Implementation** is the new approach that modifies the toJSON() method on stringify and uses a reviver method passed to JSON.parse() on parse.
 
 [[https://github.com/Irrelon/ForerunnerDB/blob/edge/js/perfTests/snapshot/Serialiser.bench.png|alt=SerialiserPerformance]]
 
