@@ -46,4 +46,4 @@ You can see the resulting benchmark below:
 
 Serialisation of an object with lots of Date() instances is now as fast as a native JSON.stringify() call and produces JSON with $date markers to allow us to re-materialise object instances.
 
-The de-serialisation method is around 1/3 faster than the initial implementation as well and around half the speed of the baseline native JSON.parse() which is acceptable given the important job it is doing :)
+The de-serialisation method is around 1/3 faster than the initial implementation and around half the speed of the baseline native JSON.parse() which is acceptable given the important job it is doing :)
