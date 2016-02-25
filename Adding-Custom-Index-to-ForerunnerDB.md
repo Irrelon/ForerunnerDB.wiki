@@ -1,6 +1,6 @@
 If you are a developer that wishes to create a custom index type to support different indexing strategies in ForerunnerDB you can write your index code and then register the index in ForerunnerDB's index registry.
 
-Your index should be an instantiatable object and accept the arguments:
+Your index should be an instantiatable object and accept the arguments that will be passed to it from ForerunnerDB when the user specifies your index type during an ensureIndex() call:
 
 ```js
 // Import the shared object so we can register with ForerunnerDB at the end of
