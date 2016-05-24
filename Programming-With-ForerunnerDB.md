@@ -1,0 +1,5 @@
+ForerunnerDB is a large JavaScript project that is broken into separate files representing different classes and mixins.
+
+The entire application is written using the Node.js module definition standard (CommonJS). The CommonJS require() method allows module dependencies to be included where they are needed. Browsers do not support require() so to generate a browser-compatible version of ForerunnerDB we run it through [Browserify](http://browserify.org/). Browserify is a post-process application that takes your Node.js code, reads all the dependencies and packages it all up into a single file for use in browsers.
+
+If you wish to extend ForerunnerDB you should start by doing so in Node.js first, then use Browserify to generate a browser-based version of your extension. This allows your code to run in both server-side and client-side environments without any source code voodoo.
