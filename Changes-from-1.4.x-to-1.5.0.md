@@ -1,4 +1,4 @@
-The 1.4 release primarily focusses on enhancing the persistent storage plugin.
+The 1.5 release primarily focusses on enhancing the persistent storage plugin.
 
 Changes to the plugin *should* not affect existing saved data and will hopefully continue to operate in the same way as you have previously experienced. The main differences are that the persistent storage will now save and load meta-data related to collections so that:
 
